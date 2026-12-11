@@ -1,0 +1,40 @@
+check,value,expected,ok
+Markets of the v2 list,146276,146276,True
+Markets after cleaning,141505,141505,True
+Markets in the J-7 table,89576,89576,True
+Training markets,71660,71660,True
+Test markets,17916,17916,True
+Events on both sides of the split,0,0,True
+Test markets in the uncertain zone,7050,7050,True
+Predictions file: same markets as the test set,True,True,True
+"Raw price Brier, all markets, brier_test.csv",0.07178335395791666,0.07178335395791667,True
+"Raw price Brier, uncertain zone, brier_test.csv",0.17045411933900936,0.17045411933900936,True
+"Raw price Brier, all markets, robustness_horizons_own.csv (J-7)",0.07178335395791666,0.07178335395791667,True
+"Raw price Brier, uncertain zone, robustness_horizons_own.csv (J-7)",0.17045411933900936,0.17045411933900936,True
+"Raw price Brier, all markets, robustness_extensions.csv",0.07178335395791666,0.07178335395791667,True
+"Raw price Brier, uncertain zone, robustness_extensions.csv",0.17045411933900936,0.17045411933900936,True
+Brier of raw_price recomputed from predictions,0.07178335395791666,0.07178335395791667,True
+Brier of recalibrated_price recomputed from predictions,0.0716675699640219,0.07166756996402192,True
+Brier of logistic_simple recomputed from predictions,0.07142825953946724,0.07142825953946724,True
+Brier of logistic_ridge recomputed from predictions,0.07139598551895562,0.07139598551895561,True
+Brier of random_forest recomputed from predictions,0.07155174561490123,0.07155174561490124,True
+Brier of gradient_boosting recomputed from predictions,0.07167153670633439,0.07167153670633437,True
+Brier of committee recomputed from predictions,0.07110162407752932,0.07110162407752932,True
+Brier of logistic_ridge_gmm recomputed from predictions,0.07139429446100361,0.07139429446100362,True
+Brier of gradient_boosting_gmm recomputed from predictions,0.07171896051387153,0.07171896051387153,True
+"Committee = mean of ridge, forest and boosting",0.0,0.0,True
+All predictions between 0 and 1,True,True,True
+"J-7 difference of committee, 05 vs 06 (all markets)",-0.0006817298803873408,-0.0006817298803873408,True
+"J-7 difference of logistic_ridge, 05 vs 06 (all markets)",-0.0003873684389610324,-0.0003873684389610324,True
+"J-7 difference of recalibrated_price, 05 vs 06 (all markets)",-0.00011578399389474928,-0.00011578399389474928,True
+Every difference lies inside its interval (all result files),True,True,True
+Summary 'significant' flags agree with the intervals,True,True,True
+J-30 markets are all in J-14,True,True,True
+J-14 markets are all in J-7,True,True,True
+J-7 markets are all in J-3,True,True,True
+No event changes side between horizons,0,0,True
+Common test markets = J-30 test markets,8412,8412,True
+GMM groups add up to the train set,71660,71660,True
+Tree leaves add up to the train set,71660,71660,True
+GMM groups add up to the test set,17916,17916,True
+Tree leaves add up to the test set,17916,17916,True

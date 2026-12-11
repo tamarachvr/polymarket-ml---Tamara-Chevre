@@ -1,0 +1,15 @@
+# Python, Jupyter and editor files (Requirement 4.12)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+
+# Raw market file: 546 MB, above GitHub's 100 MB limit. code/01_get_markets.py downloads it.
+data/markets.parquet
+# Hugging Face download cache created by code/01_get_markets.py
+data/.cache/
+
+# Private working notes and local Claude Code settings, not part of the project
+RESUME_CLAUDE_CODE.md
+.claude/
