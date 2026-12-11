@@ -10,10 +10,11 @@ Paper: `paper.pdf`. Recording: `recording.mp4` (or the link given here).
 
 ## Quick start (for the evaluator)
 
-Open a terminal in the project folder (macOS, Linux, Windows or a Nuvolos terminal) and run:
+Open a terminal (macOS, Linux, Windows or a Nuvolos terminal) and run:
 
 | | macOS, Linux, Nuvolos | Windows |
 |---|---|---|
+| 0. Get the project | `git clone https://github.com/tamarachvr/polymarket-ml---Tamara-Chevre.git` then `cd polymarket-ml---Tamara-Chevre` | same |
 | 1. Create the environment | `python3 -m venv .venv` | `py -m venv .venv` |
 | 2. Activate it | `source .venv/bin/activate` | `.venv\Scripts\activate` |
 | 3. Install the packages | `pip install -r requirements.txt` | `pip install -r requirements.txt` |
