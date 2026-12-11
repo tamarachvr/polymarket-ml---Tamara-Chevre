@@ -14,20 +14,26 @@ Open a terminal in the project folder (macOS, Linux, Windows or a Nuvolos termin
 
 | | macOS, Linux, Nuvolos | Windows |
 |---|---|---|
-| 1. Create the environment | `python3.13 -m venv .venv` | `py -3.13 -m venv .venv` |
+| 1. Create the environment | `python3 -m venv .venv` | `py -m venv .venv` |
 | 2. Activate it | `source .venv/bin/activate` | `.venv\Scripts\activate` |
 | 3. Install the packages | `pip install -r requirements.txt` | `pip install -r requirements.txt` |
 | 4. Run the whole project | `python main.py` | `python main.py` |
 
+Python 3.12 or 3.13 is needed (`python3 --version` shows it).
+
 `python main.py` runs the notebooks 05, 06 and 07 from top to bottom, each in a fresh kernel,
-and saves them with their outputs (about 25 minutes; no internet access and no account
-needed: the input tables are in `data/`). It prints each step and its running time, and
+and saves them with their outputs (about 25 minutes on a recent laptop, 45 minutes on
+Nuvolos; no internet access and no account needed: the input tables are in `data/`). It prints each step and its running time, and
 ends with `Consistency checks passed: 39 of 39` and `Done in ... min. Results in results/,
-figures in figures/, tables in tables/.` If a step fails, it stops with an error message.
+figures in figures/, tables in tables/.` If a step fails, it stops with an error message. On Nuvolos, Jupyter prints the line
+`WARNING | Kernel is running over TCP without encryption` at each step: it is harmless.
+The notebooks, results, figures and tables are also saved in the repository, so they can be
+read without running anything.
 
 ## Installation
 
-Python 3.13 (tested with 3.13.17); the package versions are fixed in `requirements.txt`.
+Python 3.12 or 3.13 (tested with 3.13.17 on macOS and 3.12.12 on Nuvolos); the package
+versions are fixed in `requirements.txt`.
 The commands are those of the quick start above. The notebooks use the standard kernel
 "Python 3" (`python3`): once the environment is activated, `jupyter lab` (or VS Code with
 the `.venv` interpreter selected) opens them with the installed packages.
@@ -63,7 +69,8 @@ data. Steps 1 and 3 need internet access; step 3 needs a free Hugging Face accou
 | 4 | `code/04_build_table.ipynb` | Checks the daily prices, cleans the markets, builds the J-7 table | 2 min |
 | 5 to 7 | as above | | 25 min |
 
-Times were measured on a MacBook Pro (Apple silicon). Random seeds are fixed (42), so the
+Times were measured on a MacBook Pro (Apple silicon, 8 cores). On Nuvolos (1 compute unit)
+the short path took 45 minutes (step 5: 8 min, step 6: 37 min, step 7: under 1 min). Random seeds are fixed (42), so the
 results are the same at each run, up to rounding in the last decimals.
 
 ## Checks against information leakage
