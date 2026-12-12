@@ -1,7 +1,3 @@
-# Written with the help of Claude Code (Anthropic) and Claude, at the author's request:
-# download the market file from Hugging Face. The author chose the method, reviewed the code
-# and ran it.
-
 import duckdb
 from huggingface_hub import hf_hub_download
 

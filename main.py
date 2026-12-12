@@ -11,8 +11,7 @@ Each notebook is run top to bottom in a fresh kernel (the Python of this environ
 outputs. The run stops with an error message if a step fails.
 """
 
-# Written with the help of Claude Code (Anthropic), at the author's request: a script that runs the
-# steps in order on any operating system. The author reviewed it and ran it.
+# Code written with the help of Claude Code at the author's request; see README, Use of AI tools.
 
 import subprocess
 import sys

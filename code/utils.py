@@ -5,10 +5,7 @@ after the cut-off day; split; models (definitions, grids, tuning) shared by 05 a
 Gaussian mixture; tables at other horizons and extra features (06).
 """
 
-# Written with the help of Claude Code (Anthropic) and Claude, at the author's request: write
-# the functions shared by the notebooks (loading, cleaning, features, models, bootstrap). The
-# author chose the method, reviewed the code and ran it.
-
+# Code written with the help of Claude Code at the author's request; see README, Use of AI tools.
 
 import re
 from pathlib import Path

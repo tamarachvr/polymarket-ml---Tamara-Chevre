@@ -1,6 +1,4 @@
-# Written with the help of Claude Code (Anthropic) and Claude, at the author's request:
-# aggregate the remote trades file into one row per market and day with DuckDB. The author
-# chose the method, reviewed the code and ran it.
+# Code written with the help of Claude Code at the author's request; see README, Use of AI tools.
 
 import sys
 import tempfile
