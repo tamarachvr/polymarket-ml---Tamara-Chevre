@@ -41,7 +41,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-`python main.py` runs the notebooks 05, 06 and 07 from top to bottom, each in a fresh kernel, and saves them with their outputs. It takes about 25 minutes on a recent laptop and 45 minutes on Nuvolos, with no internet access or account needed. It prints each step and its running time, and ends with `Consistency checks passed: 39 of 39`. If a step fails, it stops with an error message. On Nuvolos, the line `WARNING | Kernel is running over TCP without encryption` is printed at each step: it is harmless.
+`python main.py` runs the notebooks 05, 06 and 07 from top to bottom, each in a fresh kernel, and saves them with their outputs. It takes about 25 minutes on a recent laptop and 45 minutes on Nuvolos, with no internet access or account needed. It prints each step and its running time, and ends with `Consistency checks passed: 39 of 39`. If a step fails, it stops with an error message. The line `WARNING | Kernel is running over TCP without encryption` may be printed at each step: it is harmless.
 
 To run the notebooks one by one instead of `python main.py`, do steps 1 to 3 first (the packages of `requirements.txt` are needed in both cases), then open `code/05_models.ipynb`, `code/06_robustness_extensions.ipynb` and `code/07_report_figures.ipynb` in this order and run each from top to bottom.
 
